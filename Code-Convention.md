@@ -77,12 +77,17 @@
 - Props 이름은 `camelCase` 로 작성
 - Style Component 로 전달하는 props 의 이름은 `$` 로 시작
 
+## 📛 상태 이름 관련
+- 상태 이름은 `camelCase` 로 작성
+- 상태 변경 함수 이름은 `camelCase` 로 작성
+
 ## 🛫 Module Export 관련
 - Component
 
 ## 함수 스타일
 - 🏹 Arrow Function 통일
-- Parameter 는 `(`,`)` 로 Wrapping 
+- Parameter 는 `(`,`)` 로 Wrapping
+- 함수 이름은 `camelCase` 로 작성
 
 ## 📂 폴더 트리 관련
 - `pages` :  페이지 단위 Component 배치
